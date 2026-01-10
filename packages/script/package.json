@@ -1,6 +1,6 @@
 {
   "name": "@fabien-labs/card-stack",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A lightweight JavaScript library to create layered UI elements with a raw, tangible feel and physical depth.",
   "scripts": {
     "format": "prettier --write \"src/**/*.ts\"",
