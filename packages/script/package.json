@@ -1,0 +1,54 @@
+{
+  "name": "@fabien-labs/card-stack",
+  "version": "1.0.1",
+  "description": "A lightweight JavaScript library to create layered UI elements with a raw, tangible feel and physical depth.",
+  "scripts": {
+    "format": "prettier --write \"src/**/*.ts\"",
+    "check-ts": "npx tsc --noEmit",
+    "build": "rollup -c"
+  },
+  "keywords": [
+    "animation",
+    "card-stack",
+    "stacking-effect",
+    "ui-ux",
+    "frontend",
+    "javascript",
+    "css-transitions",
+    "deck-animation"
+  ],
+  "author": "fabien-labs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fabien-labs/card-stack"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/card-stack.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/card-stack.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "rollup": "^4.55.1",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.5"
+  },
+  "dependencies": {
+    "zod": "^4.3.5"
+  }
+}

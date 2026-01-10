@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <section
+      style="width: 100%; height: 50vh; display: flex; justify-content: center; align-items: center"
+    >
+      <!-- You can style this div however you want -->
+      <div style="width: 30%; height: 50%; border: 1px solid black">
+        <!-- Never style this div (hight risk of unwanted behavior) -->
+        <div id="stack1">
+          <img style="border-radius: 10px" src="assets/bobby-oeMBcVDmCY8-unsplash.jpg" />
+          <img
+            style="border-radius: 10px"
+            src="assets/matthew-stephenson-cCtgSzJt81k-unsplash.jpg"
+          />
+          <img style="border-radius: 10px" src="assets/serjan-midili-IHG9jyKiUac-unsplash.jpg" />
+          <img style="border-radius: 10px" src="assets/unnnn-xrsvTmS6JVM-unsplash.jpg" />
+        </div>
+      </div>
+    </section>
+
+    <div>
+      <button id="ButtonSetup">Setup</button>
+      <button id="ButtonDestroy">Destroy</button>
+    </div>
+    <div>
+      <button id="ButtonNext">Next</button>
+      <button id="ButtonPrev">Previous</button>
+      <button id="ButtonGoTo">Go to 2</button>
+    </div>
+    <div>
+      <button id="ButtonShow">Show</button>
+      <button id="ButtonHide">Hide</button>
+    </div>
+    <div>
+      <button id="ButtonStart">Start</button>
+      <button id="ButtonStop">Stop</button>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>

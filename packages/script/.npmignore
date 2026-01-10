@@ -1,0 +1,96 @@
+# =============================================================
+# SOURCE CONTROL
+# =============================================================
+.git
+.gitignore
+.gitattributes
+.svn
+.hg
+
+# =============================================================
+# OPERATING SYSTEMS (Windows, macOS, Linux)
+# =============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =============================================================
+# TESTING AND COVERAGE
+# =============================================================
+tests/
+spec/
+__tests__/
+*.test.js
+*.spec.js
+*.test.ts
+*.spec.ts
+coverage/
+.nyc_output
+
+# =============================================================
+# BUILD TOOLS AND CONFIGURATIONS
+# =============================================================
+.babelrc
+.eslintrc*
+.prettierrc*
+.editorconfig
+tsconfig.json
+rollup.config.js
+webpack.config.js
+.travis.yml
+circle.yml
+
+# =============================================================
+# LOCAL DEVELOPMENT / LOGS
+# =============================================================
+node_modules/
+jspm_packages/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# =============================================================
+# DOCUMENTATION AND ASSETS
+# =============================================================
+docs/
+examples/
+screenshots/
+media/
+
+# Exceptions: Do NOT ignore these specific markdown files
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# =============================================================
+# IDE AND EDITORS
+# =============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace

@@ -1,0 +1,24 @@
+{
+  "name": "code",
+  "version": "1.0.0",
+  "description": "The card-stack.js script is designed to make it easier to create and then animate stacked elements. Inspired by stacked analog photos, this effect is meant to evoke a vintage feel.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fabien-labs/card-stack"
+  },
+  "keywords": [],
+  "author": "fabien-labs",
+  "license": "MIT",
+  "type": "commonjs",
+  "private": "true",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  }
+}
